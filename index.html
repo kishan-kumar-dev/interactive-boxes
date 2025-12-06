@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BOGO Offer — Interactive</title>
+
+    <!-- Inter font to match Figma -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrapper" role="main">
+      <header class="top">
+        <div class="hr"></div>
+        <h1>YAY! It's BOGO</h1>
+        <div class="hr"></div>
+      </header>
+
+      <section class="cards" id="cards">
+        <!-- Card 1 -->
+        <article class="card" data-id="1" aria-expanded="false">
+          <div class="card-inner">
+            <div class="left">
+              <label class="radio-wrap">
+                <input type="radio" name="units" value="1" />
+                <span class="custom-radio" aria-hidden="true"></span>
+              </label>
+              <div class="label-group">
+                <div class="unit">1 Unit <span class="pill">10% Off</span></div>
+                <div class="muted">Standard Price</div>
+              </div>
+            </div>
+
+            <div class="right">
+              <div class="price">$10.00 USD</div>
+              <div class="old">$24.00 USD</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 (expanded, most popular) -->
+        <article class="card selected" data-id="2" aria-expanded="true">
+          <div class="mp">MOST POPULAR</div>
+
+          <div class="card-inner">
+            <div class="left">
+              <label class="radio-wrap">
+                <input type="radio" name="units" value="2" checked />
+                <span class="custom-radio" aria-hidden="true"></span>
+              </label>
+              <div class="label-group">
+                <div class="unit">2 Unit <span class="pill">20% Off</span></div>
+              </div>
+            </div>
+
+            <div class="right">
+              <div class="price">$18.00 USD</div>
+              <div class="old">$24.00 USD</div>
+            </div>
+          </div>
+
+          <div class="expanded">
+            <div class="expanded-row headers">
+              <div></div>
+              <div class="head">Size</div>
+              <div class="head">Colour</div>
+            </div>
+
+            <div class="expanded-row">
+              <div class="num">#1</div>
+              <select class="sel">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="sel">
+                <option>Black</option>
+                <option>Colour</option>
+              </select>
+            </div>
+
+            <div class="expanded-row">
+              <div class="num">#2</div>
+              <select class="sel">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+              <select class="sel">
+                <option>Colour</option>
+                <option>Black</option>
+              </select>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card" data-id="3" aria-expanded="false">
+          <div class="card-inner">
+            <div class="left">
+              <label class="radio-wrap">
+                <input type="radio" name="units" value="3" />
+                <span class="custom-radio" aria-hidden="true"></span>
+              </label>
+              <div class="label-group">
+                <div class="unit">3 Unit <span class="pill">30% Off</span></div>
+              </div>
+            </div>
+
+            <div class="right">
+              <div class="price">$24.00 USD</div>
+              <div class="old">$24.00 USD</div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- footer: delivery left, total right on the same line -->
+      <footer class="footer">
+        <div class="bottom-row">
+          <div class="delivery">Free Delivery</div>
+
+          <div class="total-line">
+            <span class="total-label">Total :</span>
+            <span id="total" class="total-price">$18.00 USD</span>
+          </div>
+        </div>
+
+        <button id="add" class="cta">+ &nbsp; Add to Cart</button>
+        <div class="powered">© Powered by Pumper</div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
